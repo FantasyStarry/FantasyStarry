@@ -64,7 +64,7 @@
   </picture>
 </p>
 
-<p align="center"><sub>数据取自 GitHub API，由 Actions 每日 03:00 UTC 自动刷新</sub></p>
+<p align="center"><sub>数据取自 GitHub API，由 Actions 每天 11:00（北京时间）自动刷新</sub></p>
 
 ## 04 · 精选项目
 
