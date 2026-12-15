@@ -5,16 +5,16 @@
 <text x="20" y="24" font-size="12" fill="url(#accent)" letter-spacing="1.2">语言 LANGS</text>
 <text x="20" y="59" font-size="11" fill="#10142B">Python</text>
 <rect x="106" y="52" width="252" height="6" rx="3" fill="#EDF0F8"/>
-<rect x="106" y="52" width="193.8" height="6" rx="3" fill="url(#accent)" fill-opacity="1"/>
-<text x="400" y="59" text-anchor="end" font-size="11" fill="#5A6485" style="font-variant-numeric: tabular-nums">76.9%</text>
+<rect x="106" y="52" width="192.8" height="6" rx="3" fill="url(#accent)" fill-opacity="1"/>
+<text x="400" y="59" text-anchor="end" font-size="11" fill="#5A6485" style="font-variant-numeric: tabular-nums">76.5%</text>
 <text x="20" y="81" font-size="11" fill="#10142B">TypeScript</text>
 <rect x="106" y="74" width="252" height="6" rx="3" fill="#EDF0F8"/>
-<rect x="106" y="74" width="24.4" height="6" rx="3" fill="url(#accent)" fill-opacity="1"/>
-<text x="400" y="81" text-anchor="end" font-size="11" fill="#5A6485" style="font-variant-numeric: tabular-nums">9.7%</text>
+<rect x="106" y="74" width="24.2" height="6" rx="3" fill="url(#accent)" fill-opacity="1"/>
+<text x="400" y="81" text-anchor="end" font-size="11" fill="#5A6485" style="font-variant-numeric: tabular-nums">9.6%</text>
 <text x="20" y="103" font-size="11" fill="#10142B">JavaScript</text>
 <rect x="106" y="96" width="252" height="6" rx="3" fill="#EDF0F8"/>
-<rect x="106" y="96" width="21.4" height="6" rx="3" fill="url(#accent)" fill-opacity="1"/>
-<text x="400" y="103" text-anchor="end" font-size="11" fill="#5A6485" style="font-variant-numeric: tabular-nums">8.5%</text>
+<rect x="106" y="96" width="22.7" height="6" rx="3" fill="url(#accent)" fill-opacity="1"/>
+<text x="400" y="103" text-anchor="end" font-size="11" fill="#5A6485" style="font-variant-numeric: tabular-nums">9.0%</text>
 <text x="20" y="125" font-size="11" fill="#10142B">C#</text>
 <rect x="106" y="118" width="252" height="6" rx="3" fill="#EDF0F8"/>
 <rect x="106" y="118" width="3.3" height="6" rx="3" fill="url(#accent)" fill-opacity="1"/>
